@@ -16,7 +16,7 @@ def amstrong(n):
 print(amstrong(n))
 
 
-#To Reverse a number
+#To Reverse a number using loops
 
 n=int(input("Enter a number to reverse it: "))
 temp=n
